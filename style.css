@@ -1,0 +1,206 @@
+@charset "utf-8";
+
+body{
+    font-family: sans-serif;
+    width: 100%;
+}
+
+p{
+    font-size: 18px;
+    line-height: 1.8;
+    opacity: 0;
+}
+
+h1,h2,h3,h4{
+    opacity: 0;
+}
+img{
+    width: 100%;
+    opacity: 0;
+  }
+
+  h3{
+    line-height: 2.5;
+  }
+.wrapper{
+    background-color: #84bae5;
+    width: 100%;
+    opacity: 0;
+    animation: bodyscaleAnime 3s forwards;
+}
+
+@keyframes bodyscaleAnime{
+
+0%{opacity: 0;} 
+20%{opacity: 0.05;}
+30%{opacity: 0.1;}
+100%{opacity: 1;}
+
+}
+
+header{
+width: 100%;
+max-width: 600px;
+margin: auto;
+opacity: 0;
+animation: headerAnime 2s forwards;
+animation-delay: 2s;
+}
+
+header img{
+animation: headerAnime 2s forwards;
+animation-delay: 2s;
+}
+
+@keyframes headerAnime{
+  0%{
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+main{
+ 
+width: 100%;
+max-width: 600px;
+margin: auto;
+background-color: #f8f6de;
+padding: 48px;
+display: flex;
+flex-direction: column;
+gap: 48px;
+opacity: 0;
+animation: mainAnime 2s forwards;
+animation-delay: 2s;
+
+}
+
+@keyframes mainAnime{
+    0%{
+    opacity: 0;
+    transform: translateY(200px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer{
+
+width: 100%;
+max-width: 600px;
+margin: auto;
+}
+
+.topFaderight{
+opacity: 0;
+animation: topFadeAnime 2s forwards;
+animation-delay: 2s;
+}
+
+@keyframes topFadeAnime{
+  0%{
+    opacity: 0;
+    transform: translateX(200px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+section{
+    background-color: white;
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    opacity: 0;
+}
+
+.video{
+width: 100%;
+aspect-ratio: 16/9;
+}
+
+.video iframe{
+    width: 100%;
+    height: 100%;
+
+}
+
+.fadeLeft{
+  opacity: 0;
+  animation: fadeLeftAnime 2.5s forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeLeftAnime{
+  0%{
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.faderight{
+  opacity: 0;
+  animation: faderightAnime 2.5s forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes faderightAnime{
+  0%{
+    opacity: 0;
+    transform: translateX(200px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.fadeOnly{
+ opacity: 0;
+  animation: fadeOnlyAnime 3s forwards;
+  animation-delay: 0.5s;
+}
+
+
+
+@keyframes fadeOnlyAnime{
+  0%{
+    opacity: 0;
+    
+
+  }
+  100%{
+    opacity: 1;
+  }
+}
+
+.fadeTop{
+  opacity: 0;
+  transform: translateY(100px);
+  animation: fadeTopAnime 2s forwards;
+}
+
+@keyframes fadeTopAnime{
+  0%{
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
