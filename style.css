@@ -97,6 +97,16 @@ max-width: 600px;
 margin: auto;
 }
 
+footer p {
+  color: white;
+  opacity: 1;
+  text-align: center;
+  display: block;
+  margin: auto;
+  padding: 16px 0;
+
+}
+
 .topFaderight{
 opacity: 0;
 animation: topFadeAnime 2s forwards;
